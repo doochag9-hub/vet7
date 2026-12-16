@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ветеринарка 1+1</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#F4F1E8;color:#23291F}
+.wrap{max-width:480px;margin:0 auto;padding:20px 16px}
+h1{font-size:28px;line-height:1.2;margin:16px 0}
+.logo{color:#2F5D3A;font-weight:700;font-size:20px}
+input{width:100%;box-sizing:border-box;height:48px;border:1px solid #C9C5B0;border-radius:14px;padding:0 16px;font-size:16px;background:#fff}
+.tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tab{border:1px solid #C9C5B0;background:#fff;border-radius:99px;height:44px;padding:0 14px;font-size:14px;font-weight:600}
+.tab.on{background:#2F5D3A;border-color:#2F5D3A;color:#fff}
+.card{background:#fff;border:1px solid #DDD8C8;border-radius:16px;padding:14px;margin-bottom:12px}
+.card b{display:block;margin-bottom:4px}
+.m{color:#5B6050;font-size:13px}
+.v{display:inline-block;background:#E1EBD2;color:#27502F;font-size:12px;font-weight:600;padding:4px 8px;border-radius:99px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="logo">Ветеринарка 1+1</div>
+<h1>Найдите проверенного ветеринара</h1>
+<input placeholder="Врач, клиника, услуга">
+<div class="tabs">
+<button class="tab on">Клиники</button>
+<button class="tab">Врачи</button>
+<button class="tab">Хирурги</button>
+<button class="tab">Товары</button>
+</div>
+<div class="card"><b>Клиника «Название»</b><span class="m">Терапия, хирургия, УЗИ</span><br><span class="v">Лицензия проверена</span></div>
+<div class="card"><b>Иван Петренко</b><span class="m">Хирург, частная практика</span><br><span class="v">Диплом проверен</span></div>
+<div class="card"><b>Анна Коваль</b><span class="m">Ветеринар, выезд на дом</span><br><span class="v">Диплом проверен</span></div>
+</div>
+</body>
+</html>
